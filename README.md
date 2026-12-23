@@ -103,9 +103,3 @@ python3 fit.py log.csv 53  # fit a cool-down starting at t=53 s
 | `cmd.py` | command shell |
 | `plot.py`, `fit.py` | plotting and exponential fits with uncertainties |
 | `docs/` | example data and figures |
-
-## Next steps
-
-- Continuous ADC scan with DMA instead of per-call `sensor_sample_fetch()` (target ~10× faster per reading)
-- Second telemetry node (ESP32 over Wi-Fi) in the same live plot
-- Binary telemetry format and a sequence-number-based loss counter on the board side
