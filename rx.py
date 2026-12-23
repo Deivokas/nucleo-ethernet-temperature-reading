@@ -1,4 +1,8 @@
-import socket, time, csv, statistics, datetime
+import socket
+import time
+import csv
+import statistics
+import datetime
 
 fname = datetime.datetime.now().strftime("z4_log_%Y%m%d_%H%M%S.csv")
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
