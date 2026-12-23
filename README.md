@@ -70,7 +70,7 @@ Each `sensor_sample_fetch()` costs ~0.2 ms, about 10× the ADC hardware conversi
 the driver path (single conversion per call). The edge is soft because network-thread and interrupt activity
 varies from cycle to cycle, so a real budget should keep 10-20 % margin (avg ≤ ~44 at 100 Hz).
 
-## Quick start
+## Initialization
 
 Laptop network (once):
 ```bash
