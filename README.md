@@ -1,7 +1,7 @@
 # NUCLEO Ethernet Telemetry (Zephyr)
 
-A small, complete measurement chain: **sensor → ADC → Zephyr firmware → Ethernet/UDP → Python analysis**,
-with a two-way command channel. Built on an STM32 NUCLEO-F767ZI and an Ubuntu laptop connected by a direct
+**sensor → ADC → Zephyr firmware → Ethernet/UDP → Python analysis**,
+with a two-way command channel. Built on an STM32 NUCLEO-F767ZI and an Ubuntu Linux connected by a direct
 Ethernet cable.
 
 The board measures its own die temperature, oversamples it, and streams it at a fixed rate. The laptop
