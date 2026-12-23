@@ -1,4 +1,6 @@
-import socket, sys
+import socket
+import sys
+
 BOARD = ("192.168.50.2", 5006)
 s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 s.settimeout(1.0)
