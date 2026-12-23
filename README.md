@@ -72,7 +72,7 @@ varies from cycle to cycle, so a real budget should keep 10-20 % margin (avg ≤
 
 ## Initialization
 
-Laptop network (once):
+PC network:
 ```bash
 nmcli con add type ethernet ifname enp0s31f6 con-name nucleo-lan \
   ipv4.method manual ipv4.addresses 192.168.50.1/24 ipv4.never-default yes ipv6.method disabled
@@ -85,7 +85,7 @@ west build -p always -b nucleo_f767zi path/to/this/repo -d build
 west flash -d build
 ```
 
-Laptop tools:
+PC tools:
 ```bash
 pip install -r requirements.txt
 python3 live.py            # live plot + CSV log
