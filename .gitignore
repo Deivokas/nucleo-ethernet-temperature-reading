@@ -1,0 +1,5 @@
+build/
+__pycache__/
+*.csv
+!docs/*.csv
+/z4_*.png
