@@ -1,4 +1,7 @@
-import sys, csv, numpy as np, matplotlib.pyplot as plt
+import sys
+import csv
+import numpy as np 
+import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit
 
 fname, t_start = sys.argv[1], float(sys.argv[2])
