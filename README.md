@@ -1,6 +1,6 @@
 # NUCLEO Ethernet Telemetry (Zephyr)
 
-**sensor → ADC → Zephyr firmware → Ethernet/UDP → Python analysis**,
+**Sensor → ADC → Zephyr firmware → Ethernet/UDP → Python analysis**,
 with a two-way command channel. Built on an STM32 NUCLEO-F767ZI and an Ubuntu Linux connected by a direct
 Ethernet cable.
 
